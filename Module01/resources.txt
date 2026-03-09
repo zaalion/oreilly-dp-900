@@ -1,0 +1,16 @@
+Module 01 Resources
+===================
+
+Microsoft Certified: Azure Data Fundamentals
+--------------------------------------------
+https://learn.microsoft.com/en-us/credentials/certifications/azure-data-fundamentals/?practice-assessment-type=certification
+
+Browse Credentials
+------------------
+https://learn.microsoft.com/en-us/credentials/browse/?levels=beginner&credential_types=certification
+
+Prepare to choose a data store in Azure
+---------------------------------------
+https://learn.microsoft.com/en-us/azure/architecture/guide/technology-choices/data-stores-getting-started
+
+

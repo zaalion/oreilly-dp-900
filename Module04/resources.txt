@@ -1,0 +1,19 @@
+Module 04 Resources
+===================
+
+What is Azure Databricks?
+-------------------------
+https://learn.microsoft.com/en-us/azure/databricks/introduction/
+
+What is Microsoft Fabric?
+-------------------------
+https://learn.microsoft.com/en-us/fabric/fundamentals/microsoft-fabric-overview
+
+Welcome to Azure Stream Analytics
+---------------------------------
+https://learn.microsoft.com/en-us/azure/stream-analytics/stream-analytics-introduction
+
+
+
+
+

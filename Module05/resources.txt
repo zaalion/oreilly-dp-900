@@ -1,0 +1,32 @@
+Module 05 Resources
+===================
+
+What is Power BI
+----------------
+https://learn.microsoft.com/en-us/power-bi/fundamentals/power-bi-overview
+
+Power BI documentation
+----------------------
+https://learn.microsoft.com/en-us/power-bi/
+
+Power BI Desktop
+----------------
+https://www.microsoft.com/en-us/power-platform/products/power-bi/desktop
+
+Model data with Power BI
+------------------------
+https://learn.microsoft.com/en-us/training/paths/model-data-power-bi/
+
+Power BI pricing
+----------------
+https://www.microsoft.com/en-us/power-platform/products/power-bi/pricing
+
+
+
+
+
+
+
+
+
+

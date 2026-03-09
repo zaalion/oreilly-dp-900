@@ -1,0 +1,7 @@
+// disclaimer: Use the following viewer tools at your own risk. I have no affiliation, nor guarantee the safety of these online tools!
+
+Avro Viewer:
+https://zymeworks.github.io/avro-viewer/
+
+Parquet Viewer:
+https://www.parquet-viewer.com/

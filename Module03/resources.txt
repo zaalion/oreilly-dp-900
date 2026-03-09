@@ -1,0 +1,24 @@
+Module 03 Resources
+===================
+
+Introduction to Azure Storage
+-----------------------------
+https://learn.microsoft.com/en-us/azure/storage/common/storage-introduction
+
+Introduction to Azure Blob Storage
+----------------------------------
+https://learn.microsoft.com/en-us/azure/storage/blobs/storage-blobs-introduction
+
+What is Azure Files?
+--------------------
+https://learn.microsoft.com/en-us/azure/storage/files/storage-files-introduction
+
+What is Azure Table storage?
+----------------------------
+https://learn.microsoft.com/en-us/azure/storage/tables/table-storage-overview
+
+AAzure Cosmos DB - Database for the AI Era
+------------------------------------------
+https://learn.microsoft.com/en-us/azure/cosmos-db/overview
+
+

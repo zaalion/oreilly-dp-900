@@ -1,0 +1,22 @@
+Module 06 Resources
+===================
+
+Browse Data Engineer Certification
+----------------------------------
+https://learn.microsoft.com/en-us/credentials/browse/?credential_types=certification&roles=data-engineer
+
+
+Microsoft Certified: Azure Data Fundamentals
+--------------------------------------------
+https://learn.microsoft.com/en-us/credentials/certifications/azure-data-fundamentals/?practice-assessment-type=certification
+
+
+
+
+
+
+
+
+
+
+

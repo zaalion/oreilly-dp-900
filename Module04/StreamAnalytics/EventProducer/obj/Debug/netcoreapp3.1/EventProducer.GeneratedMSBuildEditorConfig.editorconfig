@@ -1,0 +1,5 @@
+is_global = true
+build_property.RootNamespace = EventProducer
+build_property.ProjectDir = C:\Data\Repo\oreilly-dp-900\Module04\StreamAnalytics\EventProducer\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 

@@ -1,0 +1,29 @@
+Module 02 Resources
+===================
+
+What is Azure SQL?
+------------------
+https://learn.microsoft.com/en-us/azure/azure-sql/azure-sql-iaas-vs-paas-what-is-overview?view=azuresql
+
+What is Azure SQL Database?
+---------------------------
+https://learn.microsoft.com/en-us/azure/azure-sql/database/sql-database-paas-overview?view=azuresql
+
+Azure Synapse Analytics
+-----------------------
+https://learn.microsoft.com/en-us/azure/synapse-analytics/
+
+Normalize Data component
+------------------------
+https://learn.microsoft.com/en-us/azure/machine-learning/component-reference/normalize-data?view=azureml-api-2
+
+Azure Database for MySQL documentation
+--------------------------------------
+https://learn.microsoft.com/en-us/azure/mysql/
+
+What is Azure Database for PostgreSQL?
+--------------------------------------
+https://learn.microsoft.com/en-us/azure/postgresql/overview
+
+
+
